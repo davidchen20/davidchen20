@@ -2,15 +2,18 @@
 
 I'm a **Computer Science & Robotics** student at the **University of Michigan – Ann Arbor** (BSE Expected May 2028). 
 
-Currently, I'm a **Simulation Software Engineering Intern** at **Quantum Signal AI** where I work on simulation tools and software infrastructure for autonomous systems.
+I'm particularly interested in systems programming, high-performance computing, and distributed systems. I enjoy building software that interacts closely with hardware, optimizing performance, and solving complex engineering problems.
 
-Outside of work, I enjoy building projects involving robotics, embedded systems, and machine learning.
+Previously, I worked as a Simulation Software Engineering Intern at Quantum Signal AI, developing software infrastructure, simulation tooling, and distributed workflows for autonomous systems.
+
+Outside of academics, I enjoy building projects involving embedded systems, networking, and robotics.
 
 ---
 
 ### 🛠️ Technical Stack & Tools
 
 * **Languages:** `C/C++`, `Python`, `Java`, `JavaScript`, `TypeScript`, `SQL`
+* **Systems & Parallel Computing:** `CUDA`, `Linux`, `FreeRTOS`, `Multithreading`
 * **Databases & Cloud:** `MySQL`, `Supabase`, `SQLite`
 * **Robotics & Simulation:** `ROS/ROS2`, `WPILib`, `Gymnasium`, `SCANeR Studio`, `SFML`
 * **Machine Learning & Vision:** `PyTorch`, `Keras`, `OpenCV`
@@ -20,14 +23,17 @@ Outside of work, I enjoy building projects involving robotics, embedded systems,
 
 ### 🔨 Currently Working On
 
+* 🌐 **Nostos** — An experimental communication protocol exploring reliable, low-bandwidth voice communication over constrained networks.
 * 🖼️ **Digital Photo Frame** — An ESP32-powered smart photo frame featuring custom display workflows, low-power memory management, and cloud backend synchronization over FreeRTOS.
 
 ---
 
 ### 🌱 Currently Exploring
 
-* **Systems & Parallel Computing:** CUDA & GPU programming, Operating Systems, High-Performance Computing, Distributed Systems
-* **Software & Robotics:** Computer Networks, Advanced Robotics Simulation in Gazebo
+* **Systems Programming:** Operating system internals, concurrency, memory management
+* **Parallel & High-Performance Computing:** CUDA kernel optimization, GPU architecture, heterogeneous computing
+* **Computer Architecture:** Processor microarchitecture, pipelining, memory hierarchies
+* **Distributed Systems & Networking:** Network protocols, distributed scheduling, low-latency communication
 
 ---
 
